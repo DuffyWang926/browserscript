@@ -1,0 +1,43 @@
+# Local secrets and configuration
+/config.js
+/server/src/config.js
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies, caches, and generated runtime data
+**/node_modules/
+**/work/
+**/.history/
+**/data/
+**/uploads/
+**/npm-cache/
+**/pnpm-store/
+**/.next/
+**/dist/
+**/build/
+**/coverage/
+**/*.tsbuildinfo
+**/*.log
+**/*.bak-*
+
+# Local output and test artifacts
+/getVoice/temp.jpg
+/video/deepseek-response-261031-retry.txt
+/video/temp.md
+/video/temp.md.pre-*
+/wechat/be.err
+/wechat/be.out
+/wechat/record.md
+/wechat/test*.html
+/wechat/test copy.html
+/wechat/我整理了GPT-Image 2.5的13种玩法，希望能承包你的假期朋友圈。.html
+/wechatProduct/data.json
+/kafe/results.json
+
+# Large nested upstream project requested to be excluded
+/wechatRss/wewe-rss/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+services:
+  wewe-rss:
+    image: cooderl/wewe-rss-sqlite:latest
+    ports:
+      - "127.0.0.1:4000:4000"
+    environment:
+      DATABASE_TYPE: sqlite
+      AUTH_CODE: ${AUTH_CODE:?请先在.env配置后台授权码}
+      FEED_MODE: fulltext
+      ENABLE_CLEAN_HTML: "true"
+      SERVER_ORIGIN_URL: http://127.0.0.1:4000
+      PLATFORM_URL: ${PLATFORM_URL:-https://weread.111965.xyz}
+      CRON_EXPRESSION: "35 5,17 * * *"
+      UPDATE_DELAY_TIME: "60"
+      TZ: Asia/Shanghai
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
