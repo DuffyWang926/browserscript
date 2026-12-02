@@ -1,8 +1,8 @@
 # Browser scripts
 
-This repository contains the browser automation scripts and related server code from the local `browser` directory.
+This repository contains the browser automation scripts and related server and WeChat RSS source code from the local `browser` directory.
 
-The nested upstream project `wechatRss/wewe-rss/` is intentionally excluded. Dependencies, local `.env` files, caches, logs, and generated data are also excluded.
+Dependency folders (`node_modules`), local `.env` files, caches, logs, and generated data are excluded.
 
 ## Local configuration
 
